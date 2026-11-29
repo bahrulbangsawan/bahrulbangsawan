@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 320" width="620" height="320" role="img" aria-labelledby="t d">
   <title id="t">Contributions by day of the week</title>
-  <desc id="d">Mon 1,390, Tue 1,060, Wed 1,112, Thu 964, Fri 1,074, Sat 1,502, Sun 1,007</desc>
+  <desc id="d">Mon 1,390, Tue 1,060, Wed 1,111, Thu 964, Fri 1,074, Sat 1,502, Sun 1,007</desc>
   <style>
     .sans { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
     .mono { font-family: 'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
@@ -29,7 +29,7 @@
   <text x="75.1" y="274" class="sans" font-size="13" text-anchor="middle" fill="#6f6e6b">Mon</text>
   <path class="growy" style="animation-delay:0.05s" d="M131.4,250 V156.6 Q131.4,152.6 135.4,152.6 H171.4 Q175.4,152.6 175.4,156.6 V250 Z" fill="#c10007"/>
   <text x="153.4" y="274" class="sans" font-size="13" text-anchor="middle" fill="#6f6e6b">Tue</text>
-  <path class="growy" style="animation-delay:0.10s" d="M209.7,250 V151.8 Q209.7,147.8 213.7,147.8 H249.7 Q253.7,147.8 253.7,151.8 V250 Z" fill="#c10007"/>
+  <path class="growy" style="animation-delay:0.10s" d="M209.7,250 V151.9 Q209.7,147.9 213.7,147.9 H249.7 Q253.7,147.9 253.7,151.9 V250 Z" fill="#c10007"/>
   <text x="231.7" y="274" class="sans" font-size="13" text-anchor="middle" fill="#6f6e6b">Wed</text>
   <path class="growy" style="animation-delay:0.15s" d="M288.0,250 V165.4 Q288.0,161.4 292.0,161.4 H328.0 Q332.0,161.4 332.0,165.4 V250 Z" fill="#c10007"/>
   <text x="310.0" y="274" class="sans" font-size="13" text-anchor="middle" fill="#6f6e6b">Thu</text>
