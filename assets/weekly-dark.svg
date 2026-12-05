@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 320" width="620" height="320" role="img" aria-labelledby="t d">
   <title id="t">Contributions per week over the last year</title>
-  <desc id="d">169 contributions a week on average; the busiest week had 873, starting Nov 15, 2026.</desc>
+  <desc id="d">180 contributions a week on average; the busiest week had 1,162, starting Nov 29, 2026.</desc>
   <style>
     .sans { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
     .mono { font-family: 'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
@@ -29,14 +29,14 @@
   </defs>
   <circle class="pulse" cx="40.0" cy="49.6" r="4" fill="#ff6467"/>
   <text x="54.0" y="54" class="mono" font-size="13" font-weight="600" letter-spacing="2.1" fill="#ff6467">WEEKLY ACTIVITY</text>
-  <text x="584.0" y="54" class="sans num" font-size="15" text-anchor="end" fill="#b4b4b2"><tspan font-weight="700" fill="#faf9f6">169</tspan> a week on average</text>
-  <path class="area" d="M36.0,247.0 L46.5,250.0 L57.1,250.0 L67.6,245.5 L78.2,242.1 L88.7,240.3 L99.2,243.2 L109.8,242.3 L120.3,247.4 L130.8,241.8 L141.4,243.0 L151.9,241.5 L162.5,237.6 L173.0,243.5 L183.5,248.9 L194.1,249.7 L204.6,241.7 L215.2,248.6 L225.7,246.1 L236.2,248.2 L246.8,231.3 L257.3,245.0 L267.8,228.7 L278.4,247.4 L288.9,242.1 L299.5,237.6 L310.0,238.5 L320.5,229.9 L331.1,244.9 L341.6,249.2 L352.2,240.6 L362.7,171.2 L373.2,189.4 L383.8,213.3 L394.3,150.1 L404.8,238.1 L415.4,212.7 L425.9,223.8 L436.5,209.0 L447.0,177.0 L457.5,232.8 L468.1,229.1 L478.6,214.8 L489.2,222.9 L499.7,235.9 L510.2,229.6 L520.8,174.2 L531.3,174.7 L541.8,177.9 L552.4,204.0 L562.9,118.0 L573.5,203.0 L584.0,158.5 L584,250 L36,250 Z" fill="url(#fade)"/>
+  <text x="584.0" y="54" class="sans num" font-size="15" text-anchor="end" fill="#b4b4b2"><tspan font-weight="700" fill="#faf9f6">180</tspan> a week on average</text>
+  <path class="area" d="M36.0,247.7 L46.5,250.0 L57.1,250.0 L67.6,246.6 L78.2,244.1 L88.7,242.7 L99.2,244.9 L109.8,244.2 L120.3,248.1 L130.8,243.9 L141.4,244.8 L151.9,243.6 L162.5,240.7 L173.0,245.1 L183.5,249.2 L194.1,249.8 L204.6,243.8 L215.2,249.0 L225.7,247.0 L236.2,248.6 L246.8,235.9 L257.3,246.3 L267.8,234.0 L278.4,248.1 L288.9,244.1 L299.5,240.7 L310.0,241.4 L320.5,234.9 L331.1,246.1 L341.6,249.4 L352.2,243.0 L362.7,190.8 L373.2,204.4 L383.8,222.4 L394.3,174.9 L404.8,241.0 L415.4,221.9 L425.9,230.3 L436.5,219.2 L447.0,195.1 L457.5,237.0 L468.1,234.3 L478.6,223.5 L489.2,229.7 L499.7,239.4 L510.2,234.7 L520.8,193.1 L531.3,193.4 L541.8,195.8 L552.4,215.5 L562.9,150.8 L573.5,214.7 L584.0,118.0 L584,250 L36,250 Z" fill="url(#fade)"/>
   <line x1="36" y1="250" x2="584" y2="250" stroke="#2e2e2d"/>
-  <path class="line" d="M36.0,247.0 L46.5,250.0 L57.1,250.0 L67.6,245.5 L78.2,242.1 L88.7,240.3 L99.2,243.2 L109.8,242.3 L120.3,247.4 L130.8,241.8 L141.4,243.0 L151.9,241.5 L162.5,237.6 L173.0,243.5 L183.5,248.9 L194.1,249.7 L204.6,241.7 L215.2,248.6 L225.7,246.1 L236.2,248.2 L246.8,231.3 L257.3,245.0 L267.8,228.7 L278.4,247.4 L288.9,242.1 L299.5,237.6 L310.0,238.5 L320.5,229.9 L331.1,244.9 L341.6,249.2 L352.2,240.6 L362.7,171.2 L373.2,189.4 L383.8,213.3 L394.3,150.1 L404.8,238.1 L415.4,212.7 L425.9,223.8 L436.5,209.0 L447.0,177.0 L457.5,232.8 L468.1,229.1 L478.6,214.8 L489.2,222.9 L499.7,235.9 L510.2,229.6 L520.8,174.2 L531.3,174.7 L541.8,177.9 L552.4,204.0 L562.9,118.0 L573.5,203.0 L584.0,158.5" pathLength="1" fill="none" stroke="#ff6467" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path class="line" d="M36.0,247.7 L46.5,250.0 L57.1,250.0 L67.6,246.6 L78.2,244.1 L88.7,242.7 L99.2,244.9 L109.8,244.2 L120.3,248.1 L130.8,243.9 L141.4,244.8 L151.9,243.6 L162.5,240.7 L173.0,245.1 L183.5,249.2 L194.1,249.8 L204.6,243.8 L215.2,249.0 L225.7,247.0 L236.2,248.6 L246.8,235.9 L257.3,246.3 L267.8,234.0 L278.4,248.1 L288.9,244.1 L299.5,240.7 L310.0,241.4 L320.5,234.9 L331.1,246.1 L341.6,249.4 L352.2,243.0 L362.7,190.8 L373.2,204.4 L383.8,222.4 L394.3,174.9 L404.8,241.0 L415.4,221.9 L425.9,230.3 L436.5,219.2 L447.0,195.1 L457.5,237.0 L468.1,234.3 L478.6,223.5 L489.2,229.7 L499.7,239.4 L510.2,234.7 L520.8,193.1 L531.3,193.4 L541.8,195.8 L552.4,215.5 L562.9,150.8 L573.5,214.7 L584.0,118.0" pathLength="1" fill="none" stroke="#ff6467" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
   <g class="peak">
-    <circle cx="562.9" cy="118.0" r="6.5" fill="#121212"/>
-    <circle cx="562.9" cy="118.0" r="4.5" fill="#ff6467"/>
-    <text x="550.9" y="123.0" class="sans num" font-size="14" text-anchor="end" fill="#b4b4b2"><tspan font-weight="700" fill="#faf9f6">873</tspan> in the week of Nov 15</text>
+    <circle cx="584.0" cy="118.0" r="6.5" fill="#121212"/>
+    <circle cx="584.0" cy="118.0" r="4.5" fill="#ff6467"/>
+    <text x="572.0" y="123.0" class="sans num" font-size="14" text-anchor="end" fill="#b4b4b2"><tspan font-weight="700" fill="#faf9f6">1,162</tspan> in the week of Nov 29</text>
   </g>
   <text x="36" y="276" class="sans" font-size="13" fill="#8e8e8c">Nov 2025</text>
   <text x="584" y="276" class="sans" font-size="13" text-anchor="end" fill="#8e8e8c">Dec 2026</text>
