@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 320" width="620" height="320" role="img" aria-labelledby="t d">
   <title id="t">Contributions by day of the week</title>
-  <desc id="d">Mon 1,613, Tue 1,165, Wed 1,195, Thu 1,249, Fri 1,450, Sat 1,921, Sun 1,415</desc>
+  <desc id="d">Mon 1,643, Tue 1,231, Wed 1,195, Thu 1,249, Fri 1,450, Sat 1,921, Sun 1,423</desc>
   <style>
     .sans { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
     .mono { font-family: 'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
@@ -25,9 +25,9 @@
   <text x="54.0" y="54" class="mono" font-size="13" font-weight="600" letter-spacing="2.1" fill="#c10007">WHEN I SHIP</text>
   <text x="584.0" y="54" class="sans num" font-size="15" text-anchor="end" fill="#5e5d5a">Busiest on <tspan font-weight="700" fill="#1e1e1d">Saturdays</tspan> · 33% on weekends</text>
   <line x1="36" y1="250" x2="584" y2="250" stroke="#dedcd8"/>
-  <path class="growy" style="animation-delay:0.00s" d="M53.1,250 V138.1 Q53.1,134.1 57.1,134.1 H93.1 Q97.1,134.1 97.1,138.1 V250 Z" fill="#c10007"/>
+  <path class="growy" style="animation-delay:0.00s" d="M53.1,250 V136.0 Q53.1,132.0 57.1,132.0 H93.1 Q97.1,132.0 97.1,136.0 V250 Z" fill="#c10007"/>
   <text x="75.1" y="274" class="sans" font-size="13" text-anchor="middle" fill="#6f6e6b">Mon</text>
-  <path class="growy" style="animation-delay:0.05s" d="M131.4,250 V170.3 Q131.4,166.3 135.4,166.3 H171.4 Q175.4,166.3 175.4,170.3 V250 Z" fill="#c10007"/>
+  <path class="growy" style="animation-delay:0.05s" d="M131.4,250 V165.6 Q131.4,161.6 135.4,161.6 H171.4 Q175.4,161.6 175.4,165.6 V250 Z" fill="#c10007"/>
   <text x="153.4" y="274" class="sans" font-size="13" text-anchor="middle" fill="#6f6e6b">Tue</text>
   <path class="growy" style="animation-delay:0.10s" d="M209.7,250 V168.2 Q209.7,164.2 213.7,164.2 H249.7 Q253.7,164.2 253.7,168.2 V250 Z" fill="#c10007"/>
   <text x="231.7" y="274" class="sans" font-size="13" text-anchor="middle" fill="#6f6e6b">Wed</text>
@@ -38,6 +38,6 @@
   <path class="growy" style="animation-delay:0.25s" d="M444.6,250 V116.0 Q444.6,112.0 448.6,112.0 H484.6 Q488.6,112.0 488.6,116.0 V250 Z" fill="#c10007"/>
   <text x="466.6" y="103.0" class="sans num" font-size="14" font-weight="700" text-anchor="middle" fill="#1e1e1d">1,921</text>
   <text x="466.6" y="274" class="sans" font-size="13" text-anchor="middle" fill="#1e1e1d">Sat</text>
-  <path class="growy" style="animation-delay:0.30s" d="M522.9,250 V152.3 Q522.9,148.3 526.9,148.3 H562.9 Q566.9,148.3 566.9,152.3 V250 Z" fill="#c10007"/>
+  <path class="growy" style="animation-delay:0.30s" d="M522.9,250 V151.8 Q522.9,147.8 526.9,147.8 H562.9 Q566.9,147.8 566.9,151.8 V250 Z" fill="#c10007"/>
   <text x="544.9" y="274" class="sans" font-size="13" text-anchor="middle" fill="#6f6e6b">Sun</text>
 </svg>
