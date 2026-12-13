@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 320" width="620" height="320" role="img" aria-labelledby="t d">
   <title id="t">Contributions per month</title>
-  <desc id="d">Dec 2025 54, Jan 2026 205, Feb 2026 238, Mar 2026 116, Apr 2026 187, May 2026 303, Jun 2026 291, Jul 2026 1,772, Aug 2026 872, Sep 2026 1,082, Oct 2026 1,260, Nov 2026 2,387, Dec 2026 3,228</desc>
+  <desc id="d">Dec 2025 54, Jan 2026 205, Feb 2026 238, Mar 2026 116, Apr 2026 187, May 2026 303, Jun 2026 291, Jul 2026 1,772, Aug 2026 872, Sep 2026 1,082, Oct 2026 1,260, Nov 2026 2,387, Dec 2026 3,408</desc>
   <style>
     .sans { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
     .mono { font-family: 'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
@@ -27,29 +27,29 @@
   <line x1="36" y1="250" x2="584" y2="250" stroke="#dedcd8"/>
   <path class="growy" style="animation-delay:0.00s" d="M41.9,250 V250.0 Q41.9,247.0 44.9,247.0 H69.3 Q72.3,247.0 72.3,250.0 V250 Z" fill="#c10007"/>
   <text x="57.1" y="274" class="sans" font-size="13" text-anchor="middle" fill="#6f6e6b">Dec</text>
-  <path class="growy" style="animation-delay:0.05s" d="M84.1,250 V245.2 Q84.1,241.2 88.1,241.2 H110.4 Q114.4,241.2 114.4,245.2 V250 Z" fill="#c10007"/>
+  <path class="growy" style="animation-delay:0.05s" d="M84.1,250 V245.7 Q84.1,241.7 88.1,241.7 H110.4 Q114.4,241.7 114.4,245.7 V250 Z" fill="#c10007"/>
   <text x="99.2" y="274" class="sans" font-size="13" text-anchor="middle" fill="#6f6e6b">Jan</text>
-  <path class="growy" style="animation-delay:0.10s" d="M126.2,250 V243.8 Q126.2,239.8 130.2,239.8 H152.6 Q156.6,239.8 156.6,243.8 V250 Z" fill="#c10007"/>
+  <path class="growy" style="animation-delay:0.10s" d="M126.2,250 V244.4 Q126.2,240.4 130.2,240.4 H152.6 Q156.6,240.4 156.6,244.4 V250 Z" fill="#c10007"/>
   <text x="141.4" y="274" class="sans" font-size="13" text-anchor="middle" fill="#6f6e6b">Feb</text>
-  <path class="growy" style="animation-delay:0.15s" d="M168.4,250 V249.0 Q168.4,245.0 172.4,245.0 H194.7 Q198.7,245.0 198.7,249.0 V250 Z" fill="#c10007"/>
+  <path class="growy" style="animation-delay:0.15s" d="M168.4,250 V249.3 Q168.4,245.3 172.4,245.3 H194.7 Q198.7,245.3 198.7,249.3 V250 Z" fill="#c10007"/>
   <text x="183.5" y="274" class="sans" font-size="13" text-anchor="middle" fill="#6f6e6b">Mar</text>
-  <path class="growy" style="animation-delay:0.20s" d="M210.5,250 V246.0 Q210.5,242.0 214.5,242.0 H236.9 Q240.9,242.0 240.9,246.0 V250 Z" fill="#c10007"/>
+  <path class="growy" style="animation-delay:0.20s" d="M210.5,250 V246.4 Q210.5,242.4 214.5,242.4 H236.9 Q240.9,242.4 240.9,246.4 V250 Z" fill="#c10007"/>
   <text x="225.7" y="274" class="sans" font-size="13" text-anchor="middle" fill="#6f6e6b">Apr</text>
-  <path class="growy" style="animation-delay:0.25s" d="M252.7,250 V241.0 Q252.7,237.0 256.7,237.0 H279.0 Q283.0,237.0 283.0,241.0 V250 Z" fill="#c10007"/>
+  <path class="growy" style="animation-delay:0.25s" d="M252.7,250 V241.7 Q252.7,237.7 256.7,237.7 H279.0 Q283.0,237.7 283.0,241.7 V250 Z" fill="#c10007"/>
   <text x="267.8" y="274" class="sans" font-size="13" text-anchor="middle" fill="#6f6e6b">May</text>
-  <path class="growy" style="animation-delay:0.30s" d="M294.8,250 V241.6 Q294.8,237.6 298.8,237.6 H321.2 Q325.2,237.6 325.2,241.6 V250 Z" fill="#c10007"/>
+  <path class="growy" style="animation-delay:0.30s" d="M294.8,250 V242.2 Q294.8,238.2 298.8,238.2 H321.2 Q325.2,238.2 325.2,242.2 V250 Z" fill="#c10007"/>
   <text x="310.0" y="274" class="sans" font-size="13" text-anchor="middle" fill="#6f6e6b">Jun</text>
-  <path class="growy" style="animation-delay:0.35s" d="M337.0,250 V178.2 Q337.0,174.2 341.0,174.2 H363.3 Q367.3,174.2 367.3,178.2 V250 Z" fill="#c10007"/>
+  <path class="growy" style="animation-delay:0.35s" d="M337.0,250 V182.2 Q337.0,178.2 341.0,178.2 H363.3 Q367.3,178.2 367.3,182.2 V250 Z" fill="#c10007"/>
   <text x="352.2" y="274" class="sans" font-size="13" text-anchor="middle" fill="#6f6e6b">Jul</text>
-  <path class="growy" style="animation-delay:0.40s" d="M379.1,250 V216.7 Q379.1,212.7 383.1,212.7 H405.5 Q409.5,212.7 409.5,216.7 V250 Z" fill="#c10007"/>
+  <path class="growy" style="animation-delay:0.40s" d="M379.1,250 V218.7 Q379.1,214.7 383.1,214.7 H405.5 Q409.5,214.7 409.5,218.7 V250 Z" fill="#c10007"/>
   <text x="394.3" y="274" class="sans" font-size="13" text-anchor="middle" fill="#6f6e6b">Aug</text>
-  <path class="growy" style="animation-delay:0.45s" d="M421.3,250 V207.7 Q421.3,203.7 425.3,203.7 H447.6 Q451.6,203.7 451.6,207.7 V250 Z" fill="#c10007"/>
+  <path class="growy" style="animation-delay:0.45s" d="M421.3,250 V210.2 Q421.3,206.2 425.3,206.2 H447.6 Q451.6,206.2 451.6,210.2 V250 Z" fill="#c10007"/>
   <text x="436.5" y="274" class="sans" font-size="13" text-anchor="middle" fill="#6f6e6b">Sep</text>
-  <path class="growy" style="animation-delay:0.50s" d="M463.4,250 V200.1 Q463.4,196.1 467.4,196.1 H489.8 Q493.8,196.1 493.8,200.1 V250 Z" fill="#c10007"/>
+  <path class="growy" style="animation-delay:0.50s" d="M463.4,250 V203.0 Q463.4,199.0 467.4,199.0 H489.8 Q493.8,199.0 493.8,203.0 V250 Z" fill="#c10007"/>
   <text x="478.6" y="274" class="sans" font-size="13" text-anchor="middle" fill="#6f6e6b">Oct</text>
-  <path class="growy" style="animation-delay:0.55s" d="M505.6,250 V152.0 Q505.6,148.0 509.6,148.0 H531.9 Q535.9,148.0 535.9,152.0 V250 Z" fill="#c10007"/>
+  <path class="growy" style="animation-delay:0.55s" d="M505.6,250 V157.3 Q505.6,153.3 509.6,153.3 H531.9 Q535.9,153.3 535.9,157.3 V250 Z" fill="#c10007"/>
   <text x="520.8" y="274" class="sans" font-size="13" text-anchor="middle" fill="#6f6e6b">Nov</text>
   <path class="growy" style="animation-delay:0.60s" d="M547.7,250 V116.0 Q547.7,112.0 551.7,112.0 H574.1 Q578.1,112.0 578.1,116.0 V250 Z" fill="#c10007"/>
-  <text x="562.9" y="103.0" class="sans num" font-size="14" font-weight="700" text-anchor="middle" fill="#1e1e1d">3,228</text>
+  <text x="562.9" y="103.0" class="sans num" font-size="14" font-weight="700" text-anchor="middle" fill="#1e1e1d">3,408</text>
   <text x="562.9" y="274" class="sans" font-size="13" text-anchor="middle" fill="#1e1e1d">Dec</text>
 </svg>
