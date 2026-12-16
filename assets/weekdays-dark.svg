@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 320" width="620" height="320" role="img" aria-labelledby="t d">
   <title id="t">Contributions by day of the week</title>
-  <desc id="d">Mon 1,685, Tue 1,740, Wed 1,658, Thu 1,495, Fri 1,916, Sat 2,260, Sun 1,561</desc>
+  <desc id="d">Mon 1,711, Tue 1,773, Wed 1,675, Thu 1,495, Fri 1,916, Sat 2,260, Sun 1,561</desc>
   <style>
     .sans { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
     .mono { font-family: 'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
@@ -25,11 +25,11 @@
   <text x="54.0" y="54" class="mono" font-size="13" font-weight="600" letter-spacing="2.1" fill="#ff6467">WHEN I SHIP</text>
   <text x="584.0" y="54" class="sans num" font-size="15" text-anchor="end" fill="#b4b4b2">Busiest on <tspan font-weight="700" fill="#faf9f6">Saturdays</tspan> · 31% on weekends</text>
   <line x1="36" y1="250" x2="584" y2="250" stroke="#2e2e2d"/>
-  <path class="growy" style="animation-delay:0.00s" d="M53.1,250 V151.1 Q53.1,147.1 57.1,147.1 H93.1 Q97.1,147.1 97.1,151.1 V250 Z" fill="#ff6467"/>
+  <path class="growy" style="animation-delay:0.00s" d="M53.1,250 V149.5 Q53.1,145.5 57.1,145.5 H93.1 Q97.1,145.5 97.1,149.5 V250 Z" fill="#ff6467"/>
   <text x="75.1" y="274" class="sans" font-size="13" text-anchor="middle" fill="#8e8e8c">Mon</text>
-  <path class="growy" style="animation-delay:0.05s" d="M131.4,250 V147.8 Q131.4,143.8 135.4,143.8 H171.4 Q175.4,143.8 175.4,147.8 V250 Z" fill="#ff6467"/>
+  <path class="growy" style="animation-delay:0.05s" d="M131.4,250 V145.7 Q131.4,141.7 135.4,141.7 H171.4 Q175.4,141.7 175.4,145.7 V250 Z" fill="#ff6467"/>
   <text x="153.4" y="274" class="sans" font-size="13" text-anchor="middle" fill="#8e8e8c">Tue</text>
-  <path class="growy" style="animation-delay:0.10s" d="M209.7,250 V152.8 Q209.7,148.8 213.7,148.8 H249.7 Q253.7,148.8 253.7,152.8 V250 Z" fill="#ff6467"/>
+  <path class="growy" style="animation-delay:0.10s" d="M209.7,250 V151.7 Q209.7,147.7 213.7,147.7 H249.7 Q253.7,147.7 253.7,151.7 V250 Z" fill="#ff6467"/>
   <text x="231.7" y="274" class="sans" font-size="13" text-anchor="middle" fill="#8e8e8c">Wed</text>
   <path class="growy" style="animation-delay:0.15s" d="M288.0,250 V162.7 Q288.0,158.7 292.0,158.7 H328.0 Q332.0,158.7 332.0,162.7 V250 Z" fill="#ff6467"/>
   <text x="310.0" y="274" class="sans" font-size="13" text-anchor="middle" fill="#8e8e8c">Thu</text>
