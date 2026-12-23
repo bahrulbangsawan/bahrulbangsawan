@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 320" width="620" height="320" role="img" aria-labelledby="t d">
   <title id="t">Contributions per month</title>
-  <desc id="d">Dec 2025 54, Jan 2026 205, Feb 2026 238, Mar 2026 116, Apr 2026 187, May 2026 303, Jun 2026 291, Jul 2026 1,772, Aug 2026 872, Sep 2026 1,082, Oct 2026 1,260, Nov 2026 2,387, Dec 2026 5,682</desc>
+  <desc id="d">Dec 2025 54, Jan 2026 205, Feb 2026 238, Mar 2026 116, Apr 2026 187, May 2026 303, Jun 2026 291, Jul 2026 1,772, Aug 2026 872, Sep 2026 1,082, Oct 2026 1,260, Nov 2026 2,387, Dec 2026 5,687</desc>
   <style>
     .sans { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
     .mono { font-family: 'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
@@ -47,9 +47,9 @@
   <text x="436.5" y="274" class="sans" font-size="13" text-anchor="middle" fill="#8e8e8c">Sep</text>
   <path class="growy" style="animation-delay:0.50s" d="M463.4,250 V223.4 Q463.4,219.4 467.4,219.4 H489.8 Q493.8,219.4 493.8,223.4 V250 Z" fill="#ff6467"/>
   <text x="478.6" y="274" class="sans" font-size="13" text-anchor="middle" fill="#8e8e8c">Oct</text>
-  <path class="growy" style="animation-delay:0.55s" d="M505.6,250 V196.0 Q505.6,192.0 509.6,192.0 H531.9 Q535.9,192.0 535.9,196.0 V250 Z" fill="#ff6467"/>
+  <path class="growy" style="animation-delay:0.55s" d="M505.6,250 V196.1 Q505.6,192.1 509.6,192.1 H531.9 Q535.9,192.1 535.9,196.1 V250 Z" fill="#ff6467"/>
   <text x="520.8" y="274" class="sans" font-size="13" text-anchor="middle" fill="#8e8e8c">Nov</text>
   <path class="growy" style="animation-delay:0.60s" d="M547.7,250 V116.0 Q547.7,112.0 551.7,112.0 H574.1 Q578.1,112.0 578.1,116.0 V250 Z" fill="#ff6467"/>
-  <text x="562.9" y="103.0" class="sans num" font-size="14" font-weight="700" text-anchor="middle" fill="#faf9f6">5,682</text>
+  <text x="562.9" y="103.0" class="sans num" font-size="14" font-weight="700" text-anchor="middle" fill="#faf9f6">5,687</text>
   <text x="562.9" y="274" class="sans" font-size="13" text-anchor="middle" fill="#faf9f6">Dec</text>
 </svg>
