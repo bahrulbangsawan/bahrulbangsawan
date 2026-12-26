@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 320" width="620" height="320" role="img" aria-labelledby="t d">
   <title id="t">Contributions by day of the week</title>
-  <desc id="d">Mon 1,919, Tue 2,140, Wed 1,820, Thu 2,088, Fri 2,235, Sat 2,721, Sun 2,247</desc>
+  <desc id="d">Mon 1,919, Tue 2,140, Wed 1,863, Thu 2,858, Fri 2,313, Sat 2,727, Sun 2,247</desc>
   <style>
     .sans { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
     .mono { font-family: 'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
@@ -23,21 +23,21 @@
   <rect x="0.5" y="0.5" width="619" height="319" rx="16" fill="#121212" stroke="#2e2e2d"/>
   <circle class="pulse" cx="40.0" cy="49.6" r="4" fill="#ff6467"/>
   <text x="54.0" y="54" class="mono" font-size="13" font-weight="600" letter-spacing="2.1" fill="#ff6467">WHEN I SHIP</text>
-  <text x="584.0" y="54" class="sans num" font-size="15" text-anchor="end" fill="#b4b4b2">Busiest on <tspan font-weight="700" fill="#faf9f6">Saturdays</tspan> · 33% on weekends</text>
+  <text x="584.0" y="54" class="sans num" font-size="15" text-anchor="end" fill="#b4b4b2">Busiest on <tspan font-weight="700" fill="#faf9f6">Thursdays</tspan> · 31% on weekends</text>
   <line x1="36" y1="250" x2="584" y2="250" stroke="#2e2e2d"/>
-  <path class="growy" style="animation-delay:0.00s" d="M53.1,250 V156.7 Q53.1,152.7 57.1,152.7 H93.1 Q97.1,152.7 97.1,156.7 V250 Z" fill="#ff6467"/>
+  <path class="growy" style="animation-delay:0.00s" d="M53.1,250 V161.3 Q53.1,157.3 57.1,157.3 H93.1 Q97.1,157.3 97.1,161.3 V250 Z" fill="#ff6467"/>
   <text x="75.1" y="274" class="sans" font-size="13" text-anchor="middle" fill="#8e8e8c">Mon</text>
-  <path class="growy" style="animation-delay:0.05s" d="M131.4,250 V145.5 Q131.4,141.5 135.4,141.5 H171.4 Q175.4,141.5 175.4,145.5 V250 Z" fill="#ff6467"/>
+  <path class="growy" style="animation-delay:0.05s" d="M131.4,250 V150.7 Q131.4,146.7 135.4,146.7 H171.4 Q175.4,146.7 175.4,150.7 V250 Z" fill="#ff6467"/>
   <text x="153.4" y="274" class="sans" font-size="13" text-anchor="middle" fill="#8e8e8c">Tue</text>
-  <path class="growy" style="animation-delay:0.10s" d="M209.7,250 V161.7 Q209.7,157.7 213.7,157.7 H249.7 Q253.7,157.7 253.7,161.7 V250 Z" fill="#ff6467"/>
+  <path class="growy" style="animation-delay:0.10s" d="M209.7,250 V164.0 Q209.7,160.0 213.7,160.0 H249.7 Q253.7,160.0 253.7,164.0 V250 Z" fill="#ff6467"/>
   <text x="231.7" y="274" class="sans" font-size="13" text-anchor="middle" fill="#8e8e8c">Wed</text>
-  <path class="growy" style="animation-delay:0.15s" d="M288.0,250 V148.1 Q288.0,144.1 292.0,144.1 H328.0 Q332.0,144.1 332.0,148.1 V250 Z" fill="#ff6467"/>
-  <text x="310.0" y="274" class="sans" font-size="13" text-anchor="middle" fill="#8e8e8c">Thu</text>
-  <path class="growy" style="animation-delay:0.20s" d="M366.3,250 V140.6 Q366.3,136.6 370.3,136.6 H406.3 Q410.3,136.6 410.3,140.6 V250 Z" fill="#ff6467"/>
+  <path class="growy" style="animation-delay:0.15s" d="M288.0,250 V116.0 Q288.0,112.0 292.0,112.0 H328.0 Q332.0,112.0 332.0,116.0 V250 Z" fill="#ff6467"/>
+  <text x="310.0" y="103.0" class="sans num" font-size="14" font-weight="700" text-anchor="middle" fill="#faf9f6">2,858</text>
+  <text x="310.0" y="274" class="sans" font-size="13" text-anchor="middle" fill="#faf9f6">Thu</text>
+  <path class="growy" style="animation-delay:0.20s" d="M366.3,250 V142.3 Q366.3,138.3 370.3,138.3 H406.3 Q410.3,138.3 410.3,142.3 V250 Z" fill="#ff6467"/>
   <text x="388.3" y="274" class="sans" font-size="13" text-anchor="middle" fill="#8e8e8c">Fri</text>
-  <path class="growy" style="animation-delay:0.25s" d="M444.6,250 V116.0 Q444.6,112.0 448.6,112.0 H484.6 Q488.6,112.0 488.6,116.0 V250 Z" fill="#ff6467"/>
-  <text x="466.6" y="103.0" class="sans num" font-size="14" font-weight="700" text-anchor="middle" fill="#faf9f6">2,721</text>
-  <text x="466.6" y="274" class="sans" font-size="13" text-anchor="middle" fill="#faf9f6">Sat</text>
-  <path class="growy" style="animation-delay:0.30s" d="M522.9,250 V140.0 Q522.9,136.0 526.9,136.0 H562.9 Q566.9,136.0 566.9,140.0 V250 Z" fill="#ff6467"/>
+  <path class="growy" style="animation-delay:0.25s" d="M444.6,250 V122.3 Q444.6,118.3 448.6,118.3 H484.6 Q488.6,118.3 488.6,122.3 V250 Z" fill="#ff6467"/>
+  <text x="466.6" y="274" class="sans" font-size="13" text-anchor="middle" fill="#8e8e8c">Sat</text>
+  <path class="growy" style="animation-delay:0.30s" d="M522.9,250 V145.5 Q522.9,141.5 526.9,141.5 H562.9 Q566.9,141.5 566.9,145.5 V250 Z" fill="#ff6467"/>
   <text x="544.9" y="274" class="sans" font-size="13" text-anchor="middle" fill="#8e8e8c">Sun</text>
 </svg>
