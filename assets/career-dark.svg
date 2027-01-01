@@ -29,52 +29,54 @@
   <text x="1090" y="62" class="sans" font-size="15" fill="#b4b4b2">Past</text>
   <text x="1216.0" y="62" class="sans num" font-size="15" text-anchor="end" fill="#b4b4b2"><tspan font-weight="700" fill="#faf9f6">11</tspan> roles</text>
   <line x1="360.0" y1="110" x2="360.0" y2="516" stroke="#2e2e2d"/>
-  <text x="399.0" y="100" class="sans num" font-size="13" text-anchor="middle" fill="#8e8e8c">2016</text>
-  <line x1="438.0" y1="110" x2="438.0" y2="516" stroke="#2e2e2d"/>
-  <text x="476.9" y="100" class="sans num" font-size="13" text-anchor="middle" fill="#8e8e8c">2017</text>
-  <line x1="515.7" y1="110" x2="515.7" y2="516" stroke="#2e2e2d"/>
-  <text x="554.6" y="100" class="sans num" font-size="13" text-anchor="middle" fill="#8e8e8c">2018</text>
-  <line x1="593.5" y1="110" x2="593.5" y2="516" stroke="#2e2e2d"/>
-  <text x="632.4" y="100" class="sans num" font-size="13" text-anchor="middle" fill="#8e8e8c">2019</text>
-  <line x1="671.3" y1="110" x2="671.3" y2="516" stroke="#2e2e2d"/>
-  <text x="710.2" y="100" class="sans num" font-size="13" text-anchor="middle" fill="#8e8e8c">2020</text>
-  <line x1="749.2" y1="110" x2="749.2" y2="516" stroke="#2e2e2d"/>
-  <text x="788.1" y="100" class="sans num" font-size="13" text-anchor="middle" fill="#8e8e8c">2021</text>
-  <line x1="827.0" y1="110" x2="827.0" y2="516" stroke="#2e2e2d"/>
-  <text x="865.9" y="100" class="sans num" font-size="13" text-anchor="middle" fill="#8e8e8c">2022</text>
-  <line x1="904.7" y1="110" x2="904.7" y2="516" stroke="#2e2e2d"/>
-  <text x="943.6" y="100" class="sans num" font-size="13" text-anchor="middle" fill="#8e8e8c">2023</text>
-  <line x1="982.5" y1="110" x2="982.5" y2="516" stroke="#2e2e2d"/>
-  <text x="1021.5" y="100" class="sans num" font-size="13" text-anchor="middle" fill="#8e8e8c">2024</text>
-  <line x1="1060.5" y1="110" x2="1060.5" y2="516" stroke="#2e2e2d"/>
-  <text x="1099.4" y="100" class="sans num" font-size="13" text-anchor="middle" fill="#8e8e8c">2025</text>
-  <line x1="1138.2" y1="110" x2="1138.2" y2="516" stroke="#2e2e2d"/>
-  <text x="1177.1" y="100" class="sans num" font-size="13" text-anchor="middle" fill="#8e8e8c">2026</text>
+  <text x="395.7" y="100" class="sans num" font-size="13" text-anchor="middle" fill="#8e8e8c">2016</text>
+  <line x1="431.5" y1="110" x2="431.5" y2="516" stroke="#2e2e2d"/>
+  <text x="467.1" y="100" class="sans num" font-size="13" text-anchor="middle" fill="#8e8e8c">2017</text>
+  <line x1="502.8" y1="110" x2="502.8" y2="516" stroke="#2e2e2d"/>
+  <text x="538.4" y="100" class="sans num" font-size="13" text-anchor="middle" fill="#8e8e8c">2018</text>
+  <line x1="574.0" y1="110" x2="574.0" y2="516" stroke="#2e2e2d"/>
+  <text x="609.7" y="100" class="sans num" font-size="13" text-anchor="middle" fill="#8e8e8c">2019</text>
+  <line x1="645.3" y1="110" x2="645.3" y2="516" stroke="#2e2e2d"/>
+  <text x="681.1" y="100" class="sans num" font-size="13" text-anchor="middle" fill="#8e8e8c">2020</text>
+  <line x1="716.8" y1="110" x2="716.8" y2="516" stroke="#2e2e2d"/>
+  <text x="752.5" y="100" class="sans num" font-size="13" text-anchor="middle" fill="#8e8e8c">2021</text>
+  <line x1="788.1" y1="110" x2="788.1" y2="516" stroke="#2e2e2d"/>
+  <text x="823.7" y="100" class="sans num" font-size="13" text-anchor="middle" fill="#8e8e8c">2022</text>
+  <line x1="859.4" y1="110" x2="859.4" y2="516" stroke="#2e2e2d"/>
+  <text x="895.0" y="100" class="sans num" font-size="13" text-anchor="middle" fill="#8e8e8c">2023</text>
+  <line x1="930.7" y1="110" x2="930.7" y2="516" stroke="#2e2e2d"/>
+  <text x="966.4" y="100" class="sans num" font-size="13" text-anchor="middle" fill="#8e8e8c">2024</text>
+  <line x1="1002.1" y1="110" x2="1002.1" y2="516" stroke="#2e2e2d"/>
+  <text x="1037.8" y="100" class="sans num" font-size="13" text-anchor="middle" fill="#8e8e8c">2025</text>
+  <line x1="1073.4" y1="110" x2="1073.4" y2="516" stroke="#2e2e2d"/>
+  <text x="1109.1" y="100" class="sans num" font-size="13" text-anchor="middle" fill="#8e8e8c">2026</text>
+  <line x1="1144.7" y1="110" x2="1144.7" y2="516" stroke="#2e2e2d"/>
+  <text x="1180.4" y="100" class="sans num" font-size="13" text-anchor="middle" fill="#8e8e8c">2027</text>
   <line x1="1216.0" y1="110" x2="1216.0" y2="516" stroke="#2e2e2d"/>
   <text x="64" y="141" class="sans" font-size="16" font-weight="600" fill="#faf9f6">KYZN</text>
-  <rect class="growx" style="animation-delay:0.00s" x="833.6" y="130" width="382.2" height="12" rx="6" fill="#ff6467"/>
-  <circle class="pulse" cx="1209.8" cy="136" r="3" fill="#121212"/>
-  <text x="821.6" y="141" class="sans" font-size="13" text-anchor="end" fill="#b4b4b2">since Feb 2022</text>
+  <rect class="growx" style="animation-delay:0.00s" x="794.2" y="130" width="350.6" height="12" rx="6" fill="#ff6467"/>
+  <circle class="pulse" cx="1138.7" cy="136" r="3" fill="#121212"/>
+  <text x="782.2" y="141" class="sans" font-size="13" text-anchor="end" fill="#b4b4b2">since Feb 2022</text>
   <text x="64" y="177" class="sans" font-size="16" font-weight="600" fill="#faf9f6">Growthacker</text>
-  <rect class="growx" style="animation-delay:0.06s" x="801.0" y="166" width="414.8" height="12" rx="6" fill="#ff6467"/>
-  <circle class="pulse" cx="1209.8" cy="172" r="3" fill="#121212"/>
-  <text x="789.0" y="177" class="sans" font-size="13" text-anchor="end" fill="#b4b4b2">since Sep 2021</text>
+  <rect class="growx" style="animation-delay:0.06s" x="764.3" y="166" width="380.4" height="12" rx="6" fill="#ff6467"/>
+  <circle class="pulse" cx="1138.7" cy="172" r="3" fill="#121212"/>
+  <text x="752.3" y="177" class="sans" font-size="13" text-anchor="end" fill="#b4b4b2">since Sep 2021</text>
   <text x="64" y="213" class="sans" font-size="16" font-weight="400" fill="#b4b4b2">Article36</text>
-  <rect class="growx" style="animation-delay:0.12s" x="1021.3" y="202" width="32.6" height="12" rx="6" fill="#b4b4b2"/>
+  <rect class="growx" style="animation-delay:0.12s" x="966.2" y="202" width="29.9" height="12" rx="6" fill="#b4b4b2"/>
   <text x="64" y="249" class="sans" font-size="16" font-weight="400" fill="#b4b4b2">Skill Academy by Ruangguru</text>
-  <rect class="growx" style="animation-delay:0.18s" x="949.9" y="238" width="19.6" height="12" rx="6" fill="#b4b4b2"/>
+  <rect class="growx" style="animation-delay:0.18s" x="900.8" y="238" width="18.0" height="12" rx="6" fill="#b4b4b2"/>
   <text x="64" y="285" class="sans" font-size="16" font-weight="400" fill="#b4b4b2">The Rabbit Wins</text>
-  <rect class="growx" style="animation-delay:0.24s" x="872.2" y="274" width="77.8" height="12" rx="6" fill="#b4b4b2"/>
+  <rect class="growx" style="animation-delay:0.24s" x="829.5" y="274" width="71.3" height="12" rx="6" fill="#b4b4b2"/>
   <text x="64" y="321" class="sans" font-size="16" font-weight="400" fill="#b4b4b2">The Surga Villa Estate</text>
-  <rect class="growx" style="animation-delay:0.30s" x="852.6" y="310" width="97.4" height="12" rx="6" fill="#b4b4b2"/>
+  <rect class="growx" style="animation-delay:0.30s" x="811.5" y="310" width="89.3" height="12" rx="6" fill="#b4b4b2"/>
   <text x="64" y="357" class="sans" font-size="16" font-weight="400" fill="#b4b4b2">Mulai Coding</text>
-  <rect class="growx" style="animation-delay:0.36s" x="794.4" y="346" width="32.6" height="12" rx="6" fill="#b4b4b2"/>
+  <rect class="growx" style="animation-delay:0.36s" x="758.2" y="346" width="29.9" height="12" rx="6" fill="#b4b4b2"/>
   <text x="64" y="393" class="sans" font-size="16" font-weight="400" fill="#b4b4b2">Sultan Alauddin Hotel &amp; Convention</text>
-  <rect class="growx" style="animation-delay:0.42s" x="625.7" y="382" width="10.0" height="12" rx="6" fill="#b4b4b2"/>
+  <rect class="growx" style="animation-delay:0.42s" x="603.5" y="382" width="10.0" height="12" rx="6" fill="#b4b4b2"/>
   <text x="64" y="429" class="sans" font-size="16" font-weight="400" fill="#b4b4b2">Chevalier Laboratory SAS</text>
-  <rect class="growx" style="animation-delay:0.48s" x="515.7" y="418" width="148.9" height="12" rx="6" fill="#b4b4b2"/>
+  <rect class="growx" style="animation-delay:0.48s" x="502.8" y="418" width="136.5" height="12" rx="6" fill="#b4b4b2"/>
   <text x="64" y="465" class="sans" font-size="16" font-weight="400" fill="#b4b4b2">Badan Mentoring Telkom University</text>
-  <rect class="growx" style="animation-delay:0.54s" x="431.4" y="454" width="109.9" height="12" rx="6" fill="#b4b4b2"/>
+  <rect class="growx" style="animation-delay:0.54s" x="425.4" y="454" width="100.8" height="12" rx="6" fill="#b4b4b2"/>
   <text x="64" y="501" class="sans" font-size="16" font-weight="400" fill="#b4b4b2">Badan Pemeriksa Keuangan RI</text>
-  <rect class="growx" style="animation-delay:0.60s" x="418.4" y="490" width="13.0" height="12" rx="6" fill="#b4b4b2"/>
+  <rect class="growx" style="animation-delay:0.60s" x="413.5" y="490" width="11.9" height="12" rx="6" fill="#b4b4b2"/>
 </svg>
