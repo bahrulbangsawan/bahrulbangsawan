@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 320" width="620" height="320" role="img" aria-labelledby="t d">
   <title id="t">Contributions by day of the week</title>
-  <desc id="d">Mon 2,020, Tue 2,314, Wed 1,942, Thu 2,996, Fri 2,350, Sat 3,206, Sun 2,407</desc>
+  <desc id="d">Mon 2,020, Tue 2,314, Wed 1,942, Thu 2,996, Fri 2,351, Sat 3,206, Sun 2,407</desc>
   <style>
     .sans { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
     .mono { font-family: 'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
